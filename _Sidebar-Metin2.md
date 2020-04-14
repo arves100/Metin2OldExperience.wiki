@@ -1,6 +1,6 @@
 ![Metin2 First Logo](https://icyber.me/images/EO5.png)
 * [Home](https://github.com/arves100/Metin2OldExperience/wiki)
-  * [About Metin2](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
+* [About Metin2](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
     * [History](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
 * [Announcements](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
   * [Game](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
@@ -13,7 +13,9 @@
 * [Fan Studies](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
   * [Client Studies](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
     * [2005 Chinese CBT](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
-___
+
+***
+
 ![Ymir First Logo](https://icyber.me/images/EOW.png)
 * [Home](https://github.com/arves100/Metin2OldExperience/wiki)
   * [About Ymir](https://github.com/arves100/Metin2OldExperience/wiki/About-Ymir)
