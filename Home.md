@@ -13,7 +13,7 @@ This wiki as a compilation of information about Metin2 and Ymir before the year 
   * [Game Upgates](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
     * [2006 Updates](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
   * [Events](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
-    * [Events](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2) 
+    * [Events](https://github.com/arves100/Metin2OldExperience/wiki/Events) 
 * [Fan Studies](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
   * [Client Studies](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
     * [2005 Chinese CBT](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
