@@ -1,0 +1,1 @@
+Ymir Entertainment was founded in 1999 in Seoul, Korea as a Game Company which is the creator of several games as Metin, Metin2, Inferna(2007)
