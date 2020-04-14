@@ -9,7 +9,7 @@ This wiki as a compilation of information about Metin2 and Ymir before the year 
 * [Announcements](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
   * [Game](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
     * [2º Beta](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
-    * [Japan Release](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
+    * [Japan Release](https://github.com/arves100/Metin2OldExperience/wiki/Japan-Release)
   * [Game Upgates](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
     * [2006 Updates](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
   * [Events](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
