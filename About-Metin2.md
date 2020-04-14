@@ -1,0 +1,1 @@
+Metin2 is a MMORPG wich first public game release announcements go back to 2004 with a Beta Server
