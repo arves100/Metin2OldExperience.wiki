@@ -13,6 +13,8 @@
 * [Fan Studies](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
   * [Client Studies](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
     * [2005 Chinese CBT](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
+* [Resources](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
+  * [Links](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
 
 ***
 
