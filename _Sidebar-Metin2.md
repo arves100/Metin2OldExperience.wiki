@@ -6,7 +6,7 @@
   * [Game](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
     * [2º Beta](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
     * [Japan Release](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
-  * [Game Upgates](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
+  * [Game Updates](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
     * [2006 Updates](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
   * [Events](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2)
     * [Events](https://github.com/arves100/Metin2OldExperience/wiki/About-Metin2) 
